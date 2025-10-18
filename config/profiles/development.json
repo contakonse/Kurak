@@ -1,0 +1,79 @@
+{
+  "name": "Development Mode",
+  "description": "Configuration for development, debugging, and testing",
+  "version": "1.0.0",
+  "launch_arguments": [
+    "-silent",
+    "-no-cef-sandbox",
+    "-console",
+    "-dev",
+    "-verbose"
+  ],
+  "environment_variables": {
+    "STEAM_COMPAT_USE_WINED3D": "1",
+    "PROTON_USE_WINED3D": "1",
+    "STEAM_COMPAT_FORCE_32BIT": "0",
+    "PROTON_DUMP_DEBUG_COMMANDS": "1",
+    "PROTON_LOG": "1",
+    "PROTON_DEBUG": "1",
+    "STEAM_COMPAT_MOUNT_PREFIX": "/mnt",
+    "PROTON_NO_ESYNC": "1",
+    "PROTON_NO_FSYNC": "1",
+    "DXVK_HUD": "1",
+    "DXVK_FRAME_RATE": "1",
+    "DXVK_ASYNC": "0",
+    "STEAM_COMPAT_LOG_PATH": "%TEMP%\\SteamCompatLogs"
+  },
+  "steam_tweaks": {
+    "disable_overlay": false,
+    "disable_telemetry": false,
+    "disable_crash_reporter": false,
+    "optimize_networking": false,
+    "memory_optimization": false,
+    "cpu_optimization": false,
+    "gpu_optimization": false,
+    "enable_debug_logging": true,
+    "enable_verbose_output": true
+  },
+  "process_settings": {
+    "priority": "normal",
+    "affinity_mask": "0xFFFFFFFF",
+    "create_new_console": true,
+    "wait_for_exit": false,
+    "timeout_ms": 60000
+  },
+  "performance_monitoring": {
+    "enabled": true,
+    "track_memory": true,
+    "track_cpu": true,
+    "track_gpu": true,
+    "track_disk": true,
+    "track_network": true,
+    "detailed_logging": true,
+    "profiling_enabled": true
+  },
+  "debugging": {
+    "enable_console": true,
+    "enable_debug_output": true,
+    "enable_profiling": true,
+    "log_level": "debug",
+    "capture_screenshots": false,
+    "capture_video": false
+  },
+  "compatibility": {
+    "windows_version": "10",
+    "architecture": "x64",
+    "minimum_memory_gb": 4,
+    "recommended_memory_gb": 8,
+    "minimum_cpu_cores": 2,
+    "recommended_cpu_cores": 4
+  },
+  "metadata": {
+    "created": "2024-01-01T00:00:00Z",
+    "last_modified": "2024-01-01T00:00:00Z",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "average_launch_time_ms": 0,
+    "tags": ["development", "debugging", "testing"]
+  }
+}

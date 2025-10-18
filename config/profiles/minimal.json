@@ -1,0 +1,55 @@
+{
+  "name": "Minimal Mode",
+  "description": "Lightweight configuration with minimal resource usage",
+  "version": "1.0.0",
+  "launch_arguments": [
+    "-silent",
+    "-no-cef-sandbox"
+  ],
+  "environment_variables": {
+    "STEAM_COMPAT_USE_WINED3D": "1",
+    "STEAM_COMPAT_FORCE_32BIT": "0",
+    "PROTON_DUMP_DEBUG_COMMANDS": "0",
+    "PROTON_LOG": "0"
+  },
+  "steam_tweaks": {
+    "disable_overlay": true,
+    "disable_telemetry": true,
+    "disable_crash_reporter": true,
+    "optimize_networking": false,
+    "memory_optimization": true,
+    "cpu_optimization": false,
+    "gpu_optimization": false
+  },
+  "process_settings": {
+    "priority": "below_normal",
+    "affinity_mask": "0xFFFFFFFF",
+    "create_new_console": false,
+    "wait_for_exit": false,
+    "timeout_ms": 20000
+  },
+  "performance_monitoring": {
+    "enabled": false,
+    "track_memory": false,
+    "track_cpu": false,
+    "track_gpu": false,
+    "track_disk": false,
+    "track_network": false
+  },
+  "compatibility": {
+    "windows_version": "10",
+    "architecture": "x64",
+    "minimum_memory_gb": 2,
+    "recommended_memory_gb": 4,
+    "minimum_cpu_cores": 1,
+    "recommended_cpu_cores": 2
+  },
+  "metadata": {
+    "created": "2024-01-01T00:00:00Z",
+    "last_modified": "2024-01-01T00:00:00Z",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "average_launch_time_ms": 0,
+    "tags": ["minimal", "lightweight", "low-resource"]
+  }
+}

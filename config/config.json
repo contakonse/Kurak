@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "steam": {
+    "install_path": null,
+    "executable_name": "steam.exe",
+    "auto_detect": true,
+    "auto_launch": false,
+    "default_launch_args": [
+      "-silent",
+      "-no-cef-sandbox",
+      "-disable-gpu-sandbox"
+    ]
+  },
+  "launch": {
+    "wait_for_exit": false,
+    "create_new_console": false,
+    "timeout_ms": 30000,
+    "priority": "normal"
+  },
+  "environment": {
+    "variables": {
+      "STEAM_COMPAT_USE_WINED3D": "1",
+      "STEAM_COMPAT_FORCE_32BIT": "0",
+      "STEAM_COMPAT_MOUNT_PREFIX": "/mnt",
+      "STEAM_COMPAT_DATA_PATH": "",
+      "STEAM_COMPAT_CLIENT_INSTALL_PATH": "",
+      "PROTON_USE_WINED3D": "1",
+      "PROTON_DUMP_DEBUG_COMMANDS": "0",
+      "PROTON_LOG": "0"
+    }
+  },
+  "gui": {
+    "theme": "dark",
+    "primary_color": "deep_purple",
+    "secondary_color": "lime",
+    "window_state": {
+      "width": 1000,
+      "height": 700,
+      "position": {
+        "x": -1,
+        "y": -1
+      },
+      "maximized": false
+    },
+    "start_minimized": false,
+    "minimize_to_tray": true,
+    "show_splash": true,
+    "splash_duration_ms": 2000
+  },
+  "logging": {
+    "level": "info",
+    "file_rotation": {
+      "enabled": true,
+      "max_files": 7,
+      "max_size_mb": 10
+    },
+    "console_output": true,
+    "file_output": true,
+    "log_directory": "logs"
+  },
+  "features": {
+    "process_monitoring": {
+      "enabled": true,
+      "interval_ms": 2000,
+      "track_steam_only": true
+    },
+    "auto_update": {
+      "enabled": true,
+      "check_interval_hours": 24,
+      "update_channel": "stable"
+    },
+    "backup": {
+      "auto_backup": true,
+      "backup_interval_days": 7,
+      "max_backups": 5
+    },
+    "steam_tweaks": {
+      "disable_overlay": false,
+      "disable_telemetry": true,
+      "disable_crash_reporter": true,
+      "optimize_networking": true,
+      "memory_optimization": true
+    }
+  },
+  "advanced": {
+    "debug_mode": false,
+    "verbose_logging": false,
+    "performance_monitoring": false,
+    "ffi_logging": false,
+    "registry_backup": true,
+    "safe_mode": false
+  },
+  "paths": {
+    "config_dir": "%APPDATA%\\Kurak",
+    "log_dir": "%APPDATA%\\Kurak\\logs",
+    "backup_dir": "%APPDATA%\\Kurak\\backups",
+    "cache_dir": "%APPDATA%\\Kurak\\cache",
+    "temp_dir": "%TEMP%\\Kurak"
+  },
+  "hotkeys": {
+    "global_launch_steam": {
+      "enabled": false,
+      "key": "Ctrl+Shift+S",
+      "modifiers": ["ctrl", "shift"],
+      "key_code": "S"
+    },
+    "global_launch_silent": {
+      "enabled": false,
+      "key": "Ctrl+Shift+Q",
+      "modifiers": ["ctrl", "shift"],
+      "key_code": "Q"
+    },
+    "global_big_picture": {
+      "enabled": false,
+      "key": "Ctrl+Shift+B",
+      "modifiers": ["ctrl", "shift"],
+      "key_code": "B"
+    }
+  },
+  "profiles": {
+    "default": {
+      "name": "Default",
+      "launch_args": [
+        "-silent",
+        "-no-cef-sandbox"
+      ],
+      "environment": {},
+      "description": "Default Steam launch profile"
+    },
+    "gaming": {
+      "name": "Gaming Mode",
+      "launch_args": [
+        "-silent",
+        "-no-cef-sandbox",
+        "-disable-gpu-sandbox",
+        "-high"
+      ],
+      "environment": {
+        "STEAM_COMPAT_USE_WINED3D": "0",
+        "PROTON_USE_WINED3D": "0"
+      },
+      "description": "Optimized for gaming performance"
+    },
+    "development": {
+      "name": "Development",
+      "launch_args": [
+        "-silent",
+        "-no-cef-sandbox",
+        "-console"
+      ],
+      "environment": {
+        "STEAM_COMPAT_USE_WINED3D": "1",
+        "PROTON_LOG": "1"
+      },
+      "description": "Development and debugging profile"
+    }
+  },
+  "metadata": {
+    "created": "2024-01-01T00:00:00Z",
+    "last_modified": "2024-01-01T00:00:00Z",
+    "last_used": null,
+    "version_created": "1.0.0",
+    "total_launches": 0,
+    "successful_launches": 0
+  }
+}

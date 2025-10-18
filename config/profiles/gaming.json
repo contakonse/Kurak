@@ -1,0 +1,66 @@
+{
+  "name": "Gaming Mode",
+  "description": "Optimized configuration for maximum gaming performance",
+  "version": "1.0.0",
+  "launch_arguments": [
+    "-silent",
+    "-no-cef-sandbox",
+    "-disable-gpu-sandbox",
+    "-high",
+    "-threaded",
+    "-disable-features=VizDisplayCompositor"
+  ],
+  "environment_variables": {
+    "STEAM_COMPAT_USE_WINED3D": "0",
+    "PROTON_USE_WINED3D": "0",
+    "STEAM_COMPAT_FORCE_32BIT": "0",
+    "PROTON_DUMP_DEBUG_COMMANDS": "0",
+    "PROTON_LOG": "0",
+    "STEAM_COMPAT_MOUNT_PREFIX": "/mnt",
+    "PROTON_NO_ESYNC": "0",
+    "PROTON_NO_FSYNC": "0",
+    "DXVK_HUD": "0",
+    "DXVK_FRAME_RATE": "0",
+    "DXVK_ASYNC": "1"
+  },
+  "steam_tweaks": {
+    "disable_overlay": false,
+    "disable_telemetry": true,
+    "disable_crash_reporter": true,
+    "optimize_networking": true,
+    "memory_optimization": true,
+    "cpu_optimization": true,
+    "gpu_optimization": true
+  },
+  "process_settings": {
+    "priority": "high",
+    "affinity_mask": "0xFFFFFFFF",
+    "create_new_console": false,
+    "wait_for_exit": false,
+    "timeout_ms": 45000
+  },
+  "performance_monitoring": {
+    "enabled": true,
+    "track_memory": true,
+    "track_cpu": true,
+    "track_gpu": true,
+    "track_disk": true,
+    "track_network": true
+  },
+  "compatibility": {
+    "windows_version": "10",
+    "architecture": "x64",
+    "minimum_memory_gb": 8,
+    "recommended_memory_gb": 16,
+    "minimum_cpu_cores": 4,
+    "recommended_cpu_cores": 8
+  },
+  "metadata": {
+    "created": "2024-01-01T00:00:00Z",
+    "last_modified": "2024-01-01T00:00:00Z",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "average_launch_time_ms": 0,
+    "tags": ["gaming", "performance", "optimized"]
+  }
+}
